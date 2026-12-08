@@ -1,5 +1,5 @@
 import { Printer } from "@thermoprint/core";
-import { WebBluetoothTransport } from "../../vendor/thermoprint/packages/web/src/transport/web-bluetooth.ts";
+import { WebBluetoothTransport } from "./web-bluetooth.ts";
 import { PRESETS, parseLabels } from "./labels.ts";
 import { renderLabel, previewLabel, toPrintImage, type Style } from "./render.ts";
 

@@ -1,3 +1,4 @@
+// From tomLadder/thermoprint packages/web/src/transport/web-bluetooth.ts (MIT License). Unmodified.
 import type {
   BleTransport,
   BleConnection,

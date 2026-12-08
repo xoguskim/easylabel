@@ -10,7 +10,7 @@
     "skipLibCheck": true,
     "types": ["web-bluetooth", "vite/client", "node"],
     "paths": {
-      "@thermoprint/core": ["../vendor/thermoprint/packages/core/src/index.ts"],
+      "@thermoprint/core": ["./vendor/thermoprint/packages/core/src/index.ts"],
       "fflate": ["./node_modules/fflate"]
     }
   },
